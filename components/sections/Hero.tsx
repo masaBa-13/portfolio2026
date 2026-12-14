@@ -1,7 +1,5 @@
 'use client';
 
-import Toggles from '@/components/layout/Toggles';
-import { useApp } from '@/contexts/AppContext';
 import { projectsData } from '@/lib/projects-data';
 import { timelineData } from '@/lib/timeline-data';
 
@@ -12,6 +10,7 @@ const [researchTitle, researchNote] = project('master-study').title.split(' — 
 
 // 何をしてきた人かを最初に読ませる。文はすべて既存データの語句をそのまま使う
 const HIGHLIGHTS = [
+    { date: event('hsfc-ambassador').date, title: event('hsfc-ambassador').title, note: event('hsfc-ambassador').tags[1] },
     { date: event('tackmore').date, title: event('tackmore').title, note: project('rememore').title },
     { date: project('maglog').period, title: project('maglog').title, note: '29隻全漁船に100%導入' },
     { date: project('master-study').period, title: researchTitle, note: researchNote },
@@ -30,41 +29,20 @@ function Title({ text }: { text: string }) {
 }
 
 export default function Hero() {
-    const { t } = useApp();
-    const [statementHead, statementTail] = t.about.philosophy.split(' × ');
-
     return (
         <section id="hero" className="intro">
             <div className="container">
-                <div className="intro-top">
-                    <span>{t.hero.location}</span>
-                    <Toggles />
-                </div>
-                <div className="intro-grid">
-                    <div>
-                        <h1 className="intro-name">祐川 雅治</h1>
-                        <p className="intro-romaji">SUKEKAWA MASAHARU</p>
-                        <ul className="intro-roles">
-                            {t.hero.roles.map((role) => (
-                                <li key={role}>{role}</li>
-                            ))}
-                        </ul>
-                        <p className="intro-statement">
-                            <span>{statementHead} ×</span> <span>{statementTail}</span>
-                        </p>
-                    </div>
-                    <ul className="intro-work">
-                        {HIGHLIGHTS.map((item) => (
-                            <li key={item.title}>
-                                <span className="intro-date">{item.date}</span>
-                                <span>
-                                    <Title text={item.title} />
-                                    {item.note && <span className="intro-note">{item.note}</span>}
-                                </span>
-                            </li>
-                        ))}
-                    </ul>
-                </div>
+                <ul className="intro-work">
+                    {HIGHLIGHTS.map((item) => (
+                        <li key={item.title}>
+                            <span className="intro-date">{item.date}</span>
+                            <span>
+                                <Title text={item.title} />
+                                {item.note && <span className="intro-note">{item.note}</span>}
+                            </span>
+                        </li>
+                    ))}
+                </ul>
             </div>
         </section>
     );

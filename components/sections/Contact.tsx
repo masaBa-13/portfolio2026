@@ -2,9 +2,9 @@
 
 import { useApp } from '@/contexts/AppContext';
 
-const MAIL = 'tackmoreinc@gmail.com';
+export const MAIL = 'tackmoreinc@gmail.com';
 
-const socialLinks = [
+export const socialLinks = [
     { name: 'Website', url: 'https://tackmore.jp' },
     { name: 'GitHub', url: 'https://github.com/masaBa-13' },
     { name: 'X / Twitter', url: 'https://x.com/masa_tkinc' },

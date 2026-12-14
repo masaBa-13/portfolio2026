@@ -1,33 +1,28 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Yusei+Magic&text=%E6%B3%A5%E8%87%AD%E3%81%84gritty&display=swap');
 
-/* 色は文字のためだけに使う。紙に近い白と墨、補足の灰、罫線の灰の4つ */
+/* 白と墨に、面と強調の青を1色だけ足す。帯は濃い灰 */
 :root {
-  --bg: #fdfdfc;
-  --text: #1a1a19;
-  --muted: #5e5e5a;
-  --rule: #d9d9d6;
-  --cell-0: #efefec;
-  --cell-1: #cdcdc9;
-  --cell-2: #9b9b96;
-  --cell-3: #63635e;
-  --cell-4: #1a1a19;
+  --bg: #fff;
+  --text: #111;
+  --muted: #5b5b58;
+  --rule: #dcdcd9;
+  --blue: #6a93e6;
+  --blue-ink: #2f5bb5;
+  --band: #222;
+  --band-text: #fff;
+  --slant: #f4f4f3;
+  --cell-0: #ececea;
+  --cell-1: #c9d7f5;
+  --cell-2: #9ab6ee;
+  --cell-3: #6a93e6;
+  --cell-4: #2f5bb5;
   --scrim: rgba(0, 0, 0, 0.35);
   --font-body: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif;
+  --font-display: 'Anton', 'Impact', sans-serif;
+  --font-hand: 'Yusei Magic', var(--font-body);
   --gutter: 20px;
   --bar-height: 56px;
-}
-
-[data-theme="dark"] {
-  --bg: #161615;
-  --text: #ebebe8;
-  --muted: #a8a8a3;
-  --rule: #3a3a38;
-  --cell-0: #272725;
-  --cell-1: #4a4a47;
-  --cell-2: #7a7a75;
-  --cell-3: #ababa6;
-  --cell-4: #ebebe8;
-  --scrim: rgba(0, 0, 0, 0.55);
 }
 
 * {
@@ -48,10 +43,21 @@ body {
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.85;
-  background: var(--bg);
+  letter-spacing: 0.02em;
   color: var(--text);
   line-break: strict;
   overflow-wrap: break-word;
+}
+
+/* 背景を斜めに横切る薄い面 */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--slant);
+  clip-path: polygon(64% 0, 100% 0, 100% 6%, 22% 100%, -16% 100%);
+  pointer-events: none;
 }
 
 a {
@@ -76,8 +82,8 @@ strong {
 }
 
 ::selection {
-  background: var(--text);
-  color: var(--bg);
+  background: var(--blue);
+  color: #fff;
 }
 
 :focus-visible {
@@ -93,130 +99,67 @@ strong {
   padding-right: max(var(--gutter), env(safe-area-inset-right));
 }
 
-.toggles {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.tgl {
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0 6px;
-  font-weight: 500;
-  white-space: nowrap;
-}
-
-/* 最初の画面: 名前、肩書き、何をしてきたかの順に上から読む */
-.intro {
-  padding: max(4px, env(safe-area-inset-top)) 0 56px;
-}
-
-.intro-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  margin-right: -6px;
-  color: var(--muted);
-}
-
-.intro-name {
-  margin-top: 2px;
-  font-size: 42px;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: 0.02em;
-}
-
-.intro-romaji {
-  margin-top: 2px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.intro-roles {
-  margin-top: 12px;
-  line-height: 1.6;
-}
-
-.intro-roles li:nth-child(-n + 2) {
-  font-weight: 700;
-}
-
-/* 主な肩書き2つを先に立て、残りの2つは1行にまとめる */
-.intro-roles li:nth-child(n + 3) {
-  display: inline;
-}
-
-.intro-roles li:nth-child(3)::after {
-  content: ' / ';
-}
-
-.intro-statement {
-  margin-top: 8px;
-  line-height: 1.6;
-}
-
-.intro-work {
-  margin-top: 16px;
-  border-top: 1px solid var(--text);
-}
-
-.intro-work li {
-  display: grid;
-  grid-template-columns: 108px minmax(0, 1fr);
-  gap: 8px;
-  padding: 7px 0 6px;
-  border-bottom: 1px solid var(--rule);
-  line-height: 1.45;
-}
-
-.intro-date {
-  padding-top: 2px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.5;
-  white-space: nowrap;
-  font-feature-settings: 'palt';
-}
-
-.intro-title {
-  display: block;
-  font-weight: 500;
-}
-
-/* 狭い幅でも語の途中で折れないようにする */
-.intro-title span,
-.intro-statement span {
-  display: inline-block;
-  word-break: keep-all;
-}
-
-.intro-note {
-  display: block;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.5;
-}
-
 /* どの節も、左に見出しや日付、右に本文という同じ骨格で組む */
 .sec {
   padding-bottom: 64px;
   scroll-margin-top: 0;
 }
 
-.sec-grid {
-  padding-top: 14px;
-  border-top: 1px solid var(--text);
+.sec-h {
+  margin-bottom: 24px;
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
 }
 
-.sec-h {
-  margin-bottom: 20px;
-  font-size: 24px;
-  font-weight: 700;
-  line-height: 1.4;
+/* 私について: 理念を極太で大きく。「泥臭い」だけ手書きの書体にする */
+.about-lead {
+  margin-bottom: 28px;
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+}
+
+.about-lead > span {
+  display: inline-block;
+  word-break: keep-all;
+}
+
+.hand {
+  font-family: var(--font-hand);
+  font-size: 1.3em;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.06em;
+}
+
+/* 写真は平行四辺形に切り、後ろに青の面をずらして置く */
+.about-photo {
+  position: relative;
+  margin: 0 0 32px;
+}
+
+.about-photo::after {
+  content: '';
+  position: absolute;
+  right: -4%;
+  bottom: -14px;
+  z-index: -1;
+  width: 46%;
+  height: 34%;
+  background: var(--blue);
+  clip-path: polygon(22% 0, 100% 0, 78% 100%, 0 100%);
+}
+
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  clip-path: polygon(14% 0, 100% 0, 86% 100%, 0 100%);
 }
 
 .about-text p {
@@ -285,9 +228,11 @@ strong {
 
 .tl-date {
   display: block;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
+  color: var(--blue-ink);
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.5;
+  letter-spacing: 0.03em;
 }
 
 .tl-main {
@@ -297,7 +242,7 @@ strong {
 .tl-title {
   display: block;
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 900;
   line-height: 1.5;
 }
 
@@ -386,8 +331,8 @@ details[open] > summary .plus::after {
 }
 
 .feat-name {
-  font-size: 30px;
-  font-weight: 700;
+  font-size: 32px;
+  font-weight: 900;
   line-height: 1.3;
 }
 
@@ -413,7 +358,7 @@ details[open] > summary .plus::after {
 
 .rows {
   margin-top: 36px;
-  border-top: 1px solid var(--text);
+  border-top: 2px solid var(--text);
 }
 
 .row {
@@ -427,7 +372,7 @@ details[open] > summary .plus::after {
 .row-name {
   display: block;
   font-size: 17px;
-  font-weight: 700;
+  font-weight: 900;
   line-height: 1.5;
 }
 
@@ -750,8 +695,8 @@ details[open] > summary .tl-thumb {
 
 .sk-cat h3 {
   margin-bottom: 2px;
-  font-size: 17px;
-  font-weight: 700;
+  font-size: 18px;
+  font-weight: 900;
   line-height: 1.5;
 }
 
@@ -763,8 +708,8 @@ details[open] > summary .tl-thumb {
   padding: 8px 0 7px;
   line-height: 1.5;
   background:
-    linear-gradient(var(--text), var(--text)) left bottom / var(--level) 1px no-repeat,
-    linear-gradient(var(--rule), var(--rule)) left bottom / 100% 1px no-repeat;
+    linear-gradient(var(--blue), var(--blue)) left bottom / var(--level) 3px no-repeat,
+    linear-gradient(var(--rule), var(--rule)) left bottom / 100% 3px no-repeat;
 }
 
 .sk-num {
@@ -791,8 +736,8 @@ details[open] > summary .tl-thumb {
 }
 
 .mail-addr {
-  font-size: 22px;
-  font-weight: 700;
+  font-size: 24px;
+  font-weight: 900;
   line-height: 1.5;
   overflow-wrap: anywhere;
   text-decoration: underline;
@@ -816,8 +761,9 @@ details[open] > summary .tl-thumb {
 }
 
 .foot {
-  padding: 4px 0 calc(var(--bar-height) + env(safe-area-inset-bottom) + 20px);
-  color: var(--muted);
+  padding: 16px 0 calc(var(--bar-height) + env(safe-area-inset-bottom) + 20px);
+  background: var(--band);
+  color: rgba(255, 255, 255, 0.7);
   font-size: 14px;
 }
 
@@ -831,7 +777,8 @@ details[open] > summary .tl-thumb {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: var(--text);
+  color: var(--band-text);
+  font-weight: 700;
 }
 
 .foot-copy {
@@ -852,8 +799,8 @@ details[open] > summary .tl-thumb {
   gap: 8px;
   min-height: var(--bar-height);
   padding: 0 max(var(--gutter), env(safe-area-inset-right)) env(safe-area-inset-bottom) max(var(--gutter), env(safe-area-inset-left));
-  background: var(--bg);
-  border-top: 1px solid var(--text);
+  background: var(--band);
+  color: var(--band-text);
 }
 
 .bar-now {
@@ -887,7 +834,7 @@ details[open] > summary .tl-thumb {
   overflow-y: auto;
   padding: 8px max(var(--gutter), env(safe-area-inset-right)) calc(var(--bar-height) + env(safe-area-inset-bottom) + 8px) max(var(--gutter), env(safe-area-inset-left));
   background: var(--bg);
-  border-top: 1px solid var(--text);
+  border-top: 3px solid var(--blue);
   visibility: hidden;
 }
 
@@ -909,11 +856,6 @@ details[open] > summary .tl-thumb {
   font-weight: 700;
 }
 
-.sheet .toggles {
-  justify-content: flex-end;
-  padding-top: 6px;
-}
-
 .scrim {
   position: fixed;
   top: 0;
@@ -925,7 +867,44 @@ details[open] > summary .tl-thumb {
 }
 
 .topbar {
+  padding-top: env(safe-area-inset-top);
+  background: var(--band);
+  color: var(--band-text);
+}
+
+.topbar-in {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 56px;
+}
+
+.topbar-name {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* スマホでは目次を下の帯から開くので、上の帯は名前とリンクだけにする */
+.topbar nav {
   display: none;
+}
+
+.topbar-icons {
+  display: flex;
+  margin: 0 -12px 0 auto;
+}
+
+.topbar-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
 }
 
 /* 404 */
@@ -935,13 +914,16 @@ details[open] > summary .tl-thumb {
 }
 
 .nf-code {
-  color: var(--muted);
+  color: var(--blue);
+  font-family: var(--font-display);
+  font-size: 96px;
+  line-height: 1.1;
 }
 
 .nf-msg {
   margin-top: 2px;
   font-size: 26px;
-  font-weight: 700;
+  font-weight: 900;
   line-height: 1.5;
 }
 
@@ -952,10 +934,6 @@ details[open] > summary .tl-thumb {
 @media (min-width: 700px) {
   :root {
     --gutter: 40px;
-  }
-
-  .intro {
-    padding-bottom: 72px;
   }
 
   .sec {
@@ -1004,24 +982,10 @@ details[open] > summary .tl-thumb {
     position: sticky;
     top: 0;
     z-index: 30;
-    display: block;
-    background: var(--bg);
-    border-bottom: 1px solid var(--rule);
   }
 
-  .topbar-in {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-    min-height: 56px;
-  }
-
-  .topbar-name {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    font-weight: 700;
-    text-decoration: none;
+  .topbar-icons {
+    margin-left: 0;
   }
 
   .topbar nav {
@@ -1037,56 +1001,15 @@ details[open] > summary .tl-thumb {
     min-width: 44px;
     min-height: 44px;
     padding: 0 6px;
+    font-weight: 700;
     text-decoration: none;
   }
 
   .topbar nav a:hover,
   .topbar nav a[aria-current='true'] {
     text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 6px;
-  }
-
-  .intro {
-    padding: 40px 0 96px;
-  }
-
-  .intro-top {
-    margin-bottom: 8px;
-    margin-right: 0;
-  }
-
-  .intro-top .toggles {
-    display: none;
-  }
-
-  .intro-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
-    column-gap: 40px;
-    align-items: start;
-  }
-
-  .intro-name {
-    margin-top: 0;
-    font-size: 52px;
-  }
-
-  .intro-roles {
-    margin-top: 18px;
-  }
-
-  .intro-statement {
-    margin-top: 14px;
-  }
-
-  .intro-work {
-    margin-top: 8px;
-  }
-
-  .intro-work li {
-    grid-template-columns: 124px minmax(0, 1fr);
-    padding: 12px 0 11px;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
   }
 
   .sec {
@@ -1105,7 +1028,11 @@ details[open] > summary .tl-thumb {
     position: sticky;
     top: 70px;
     margin-bottom: 0;
-    font-size: 20px;
+    font-size: 44px;
+  }
+
+  .about-lead {
+    font-size: 30px;
   }
 
   .sec-body {
@@ -1157,5 +1084,11 @@ details[open] > summary .tl-thumb {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+
+@media print {
+  body::before {
+    display: none;
   }
 }

@@ -29,9 +29,11 @@ const translations = {
                 'IoT × 地方創生',
             ],
             location: '函館, 北海道',
+            toTimeline: '経歴の一覧へ',
         },
         about: {
             philosophy: 'ローカルな泥臭い課題 × テクノロジーの実装',
+            philosophyHand: '泥臭い',
             specs: [
                 { key: '名前',     value: '祐川 雅治 (Sukekawa Masaharu)' },
                 { key: '役職',     value: 'CEO / ソフトウェアエンジニア / 起業家' },
@@ -102,9 +104,11 @@ const translations = {
                 'IoT × Regional Innovation',
             ],
             location: 'Hakodate, Hokkaido',
+            toTimeline: 'To the timeline',
         },
         about: {
             philosophy: 'Local gritty problems × Technology implementation',
+            philosophyHand: 'gritty',
             specs: [
                 { key: 'Name',         value: 'Masaharu Sukekawa (祐川 雅治)' },
                 { key: 'Role',         value: 'CEO / Software Engineer / Entrepreneur' },

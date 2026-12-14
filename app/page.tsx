@@ -7,6 +7,7 @@ import Projects from '@/components/sections/Projects';
 import ContribGraph from '@/components/sections/ContribGraph';
 import Skills from '@/components/sections/Skills';
 import Contact from '@/components/sections/Contact';
+import ChatWidget from '@/components/chat/ChatWidget';
 
 export default function Home() {
     return (
@@ -22,6 +23,7 @@ export default function Home() {
                 <Contact />
             </main>
             <Footer />
+            <ChatWidget />
         </>
     );
 }

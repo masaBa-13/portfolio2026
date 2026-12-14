@@ -1,0 +1,73 @@
+/* 最初の画面: ナビのすぐ下から経歴の一覧で始める。上の余白はほかの節どうしの間（.sec の下の余白）と同じ */
+.intro {
+  padding-bottom: 48px;
+}
+
+/* 最近の主な実績 */
+.intro-work {
+  margin-top: 64px;
+}
+
+/* スマホでは「〜 現在」まで入る幅が取れないので、日付をタイトルの上に置く */
+.intro-work li {
+  display: grid;
+  gap: 2px;
+  padding: 12px 0 11px;
+  border-bottom: 1px solid var(--rule);
+  line-height: 1.45;
+}
+
+.intro-date {
+  color: var(--blue-ink);
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.3;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.intro-title {
+  display: block;
+  font-weight: 700;
+}
+
+/* 狭い幅でも語の途中で折れないようにする。1語が幅を超えるときだけ折る */
+.intro-title span {
+  display: inline-block;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.intro-note {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (min-width: 700px) {
+  .intro-work {
+    margin-top: 80px;
+  }
+}
+
+@media (min-width: 900px) {
+  .intro {
+    padding-bottom: 96px;
+  }
+
+  .intro-work {
+    max-width: 980px;
+    margin-top: 96px;
+  }
+
+  .intro-work li {
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 8px;
+    padding: 14px 0 13px;
+  }
+
+  .intro-title {
+    font-size: 18px;
+  }
+}

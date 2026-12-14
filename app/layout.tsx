@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
+import './hero.css';
 import { AppProvider } from '@/contexts/AppContext';
 
 export const metadata: Metadata = {
@@ -39,10 +40,8 @@ export default function RootLayout({
     return (
         <html lang="ja" data-scroll-behavior="smooth" suppressHydrationWarning>
             <head>
-                <meta name="theme-color" content="#fdfdfc" />
+                <meta name="theme-color" content="#222222" />
                 <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-                {/* Prevent flash of wrong theme */}
-                <script dangerouslySetInnerHTML={{ __html: `(function(){var t=localStorage.getItem('pf-theme')||'light';document.documentElement.setAttribute('data-theme',t);if(t==='dark'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#161615');}})();` }} />
                 {/* Polyfills for iOS Safari < 15.4 */}
                 <script dangerouslySetInnerHTML={{ __html: `
                   if(!Object.hasOwn){Object.hasOwn=function(o,k){return Object.prototype.hasOwnProperty.call(o,k)};}

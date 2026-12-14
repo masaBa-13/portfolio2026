@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { skillCategories } from '@/lib/skills-data';
 import { projectsData } from '@/lib/projects-data';
 import { useApp } from '@/contexts/AppContext';
-import Toggles from '@/components/layout/Toggles';
 
 export default function SkillsPage() {
     const { t } = useApp();
@@ -19,7 +18,7 @@ export default function SkillsPage() {
                 .resume-wrap {
                     max-width: 800px;
                     margin: 0 auto;
-                    padding: max(4px, env(safe-area-inset-top)) max(var(--gutter), env(safe-area-inset-right)) 72px max(var(--gutter), env(safe-area-inset-left));
+                    padding: 0 max(var(--gutter), env(safe-area-inset-right)) 72px max(var(--gutter), env(safe-area-inset-left));
                 }
                 .resume-nav {
                     display: flex;
@@ -27,8 +26,9 @@ export default function SkillsPage() {
                     align-items: center;
                     flex-wrap: wrap;
                     gap: 0 8px;
-                    padding: 4px 0;
-                    border-bottom: 1px solid var(--text);
+                    padding: max(4px, env(safe-area-inset-top)) max(var(--gutter), env(safe-area-inset-right)) 4px max(var(--gutter), env(safe-area-inset-left));
+                    background: var(--band);
+                    color: var(--band-text);
                 }
                 .resume-nav a {
                     display: inline-flex;
@@ -48,7 +48,6 @@ export default function SkillsPage() {
                     font-weight: 700;
                     white-space: nowrap;
                     text-decoration: underline;
-                    text-decoration-color: var(--text);
                     text-decoration-thickness: 2px;
                     text-underline-offset: 5px;
                 }
@@ -56,10 +55,10 @@ export default function SkillsPage() {
                     padding: 36px 0 32px;
                 }
                 .resume-name {
-                    font-weight: 700;
+                    font-weight: 900;
                     font-size: 40px;
                     line-height: 1.2;
-                    letter-spacing: 0.02em;
+                    letter-spacing: 0.12em;
                 }
                 .resume-role {
                     margin-top: 6px;
@@ -87,10 +86,11 @@ export default function SkillsPage() {
                 .resume-section-title {
                     margin-bottom: 18px;
                     padding-top: 12px;
-                    border-top: 1px solid var(--text);
-                    font-weight: 700;
-                    font-size: 22px;
+                    border-top: 3px solid var(--blue);
+                    font-weight: 900;
+                    font-size: 24px;
                     line-height: 1.4;
+                    letter-spacing: 0.06em;
                 }
                 .resume-skills-grid {
                     display: grid;
@@ -100,7 +100,7 @@ export default function SkillsPage() {
                 .resume-skill-category h3 {
                     margin-bottom: 8px;
                     font-size: 18px;
-                    font-weight: 700;
+                    font-weight: 900;
                     line-height: 1.4;
                 }
                 .resume-skill-tags {
@@ -132,7 +132,7 @@ export default function SkillsPage() {
                 }
                 .resume-project-title {
                     font-size: 18px;
-                    font-weight: 700;
+                    font-weight: 900;
                     line-height: 1.5;
                 }
                 .resume-project-period {
@@ -159,7 +159,7 @@ export default function SkillsPage() {
                     gap: 8px;
                     margin-top: 40px;
                     padding-top: 16px;
-                    border-top: 1px solid var(--text);
+                    border-top: 3px solid var(--blue);
                     color: var(--muted);
                     font-size: 15px;
                 }
@@ -173,13 +173,14 @@ export default function SkillsPage() {
                     .resume-name { font-size: 48px; }
                 }
                 @media print {
-                    :root, [data-theme="dark"] {
+                    :root {
                         --bg: #fff;
                         --text: #1a1a19;
                         --muted: #5e5e5a;
                         --rule: #d9d9d6;
                     }
                     html, body, .resume-root { background: #fff !important; }
+                    .resume-section-title, .resume-footer { border-top-color: #1a1a19; }
                     .resume-nav { display: none !important; }
                     .resume-wrap { padding: 0 !important; max-width: 100% !important; }
                     .resume-profile { padding-top: 0; }
@@ -196,18 +197,17 @@ export default function SkillsPage() {
             `}</style>
 
             <div className="resume-root">
-                <div className="resume-wrap">
-
-                    {/* Nav */}
-                    <div className="resume-nav">
-                        <Link href="/">{t.sheet.back}</Link>
-                        <div className="resume-tools">
-                            <button className="resume-print-btn" onClick={() => window.print()}>
-                                {t.sheet.print}
-                            </button>
-                            <Toggles />
-                        </div>
+                {/* Nav */}
+                <div className="resume-nav">
+                    <Link href="/">{t.sheet.back}</Link>
+                    <div className="resume-tools">
+                        <button className="resume-print-btn" onClick={() => window.print()}>
+                            {t.sheet.print}
+                        </button>
                     </div>
+                </div>
+
+                <div className="resume-wrap">
 
                     {/* Profile */}
                     <div className="resume-profile">

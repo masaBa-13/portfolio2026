@@ -1,0 +1,199 @@
+# 私について
+- 名前: 祐川 雅治 (Sukekawa Masaharu)
+- 役職: CEO / ソフトウェアエンジニア / 起業家
+- 会社: 株式会社TackMore
+- 大学: 公立はこだて未来大学 大学院
+- 団体: 学生団体ISARIBI with / おさかな日和
+- 拠点: 函館, 北海道, Japan
+- 趣味: カメラ / スノボ / コーヒー
+- 所属: 株式会社TackMore
+- 役職: 代表取締役 CEO
+- 拠点: 函館, 北海道
+- GitHub: github.com/masaBa-13
+- 肩書き: CEO / 株式会社TackMore / 公立はこだて未来大学 大学院生 / Social Tech Entrepreneur / IoT × 地方創生
+- 考え方: ローカルな泥臭い課題 × テクノロジーの実装
+- 高度な情報技術（IoT、Webアプリ等）を単なる技術実験に留めず、明確な社会的・経済的・法的なコンテキストに正確に実装する適応能力を持つ。
+- 水産業DXから始まり、コミュニティ運営、法人設立、SaaS開発まで、常に「現場の課題」にテクノロジーを精緻に適合させるアプローチを一貫。
+- モラトリアムな学生プロジェクトから、資本主義の市場原理のなかで社会変革を推進するシリアルアントレプレナーへと進化中。
+
+# 経歴（古い順）
+## 2023.06 学生団体 ISARIBI with 設立
+チームリーダーとして漁業・水産分野の課題解決に取り組む学生団体を立ち上げ。サラダフィッシュFUGUBOの商品開発を主導。
+- チームリーダーとして組織運営を担当
+- サラダフィッシュFUGUBOの商品開発
+- 未利用魚活用プロジェクトの推進
+- 北大水産科学研究院との連携
+タグ: リーダーシップ, 商品開発, 水産業
+記事: 【学生団体 ISARIBI with】商品開発班が「FUGUBO」の商品開発を行いました！（北海道大学 地域水産業共創センター） https://www2.fish.hokudai.ac.jp/rfc/isaribiwith/20231130.html
+記事: 【商品開発班③】商品開発ストーリー（後半）（学生団体ISARIBI with（note）） https://note.com/isaribi_with/n/ncb2b4e636931
+## 2023.06 DXCUP2024 参加
+遊牧民が抱える社会課題を解決するIoTソリューションを提案。JICAセミナーにて発表。
+- 遊牧民の「商店・教育・医療へのアクセス困難」を課題設定
+- 牧畜業の環境リスクに対するIoTソリューション設計
+- JICA主催のセミナーで発表
+タグ: IoT, ソーシャルイノベーション, DX
+記事: モンゴル・ウランバートルにて、日本とモンゴルの高専生や大学生を対象としたDXビジネスコンテスト「DXCUP2024」を開催しました。（JICA） https://www.jica.go.jp/information/seminar/2023/20231226_2.html
+## 2023 - 2024 DEMOLA プログラム参加
+企業課題に対して大学生が解決法を提案するプログラムに参加。「輝く未来へ、函館の水産物を極めよ！」の課題提供。
+- CREEN人材育成プログラムの一環
+- 北大・北教大・未来大の8名チームを編成
+- 「100年後も美味しい昆布・魚を」をテーマにピッチ発表
+タグ: 産学連携, プレゼンテーション
+記事: DEMOLA 2023年度3rdチャレンジ 最終プレゼンテーションを行いました(2023年12月3日)（北海道大学 地域水産業共創センター） https://www2.fish.hokudai.ac.jp/rfc/news/20231212.html
+## 2024.02 99Bar 開業
+学生の「やりたい」を叶えるBar。経営に興味がある学生がターゲット分析や経費管理を実践できる場を創出。
+- 代表として飲食店舗運営を主導
+- 学生のビジネス実践の場を提供
+- コミュニティ・マネジメントの実践
+- 未利用魚を活用したメニュー開発
+タグ: 経営, コミュニティ, 飲食
+記事: 【プロジェクト紹介③】灯火が集い、未来を作る。99にともしびプロジェクト（学生団体ISARIBI with（note）） https://note.com/isaribi_with/n/n4a6fbe618ee5
+## 2024.04 スマート道南プロジェクト
+マグロ漁獲情報共有システム「マグログ」とIoT箱罠検知システムの開発をリーダーとして主導。
+- マグログ: 同期型通信(電話)から非同期型Webアプリへ移行
+- 29隻の全漁船に100%のペネトレーション達成
+- IoT箱罠: 加速度センサーから磁気センサーへの最適化
+- 電波法のコンプライアンスクリア
+タグ: IoT, Web App, UI/UX, DX
+記事: 地域課題解決へＩＴ活用 未来大生グループ、松前町と開発進める（函館新聞（e-HAKODATE）） https://www.ehako.com/news/news2024a/14437_index_msg.shtml
+記事: スマート道南 プロジェクト報告書（公立はこだて未来大学） https://www.fun.ac.jp/wp/wp-content/uploads/2024_project11.pdf
+記事: スマート道南 グループ報告書（公立はこだて未来大学） https://www.fun.ac.jp/wp/wp-content/uploads/2024_group11.pdf
+記事: スマート道南 ポスター（公立はこだて未来大学） https://www.fun.ac.jp/wp/wp-content/uploads/2024_mainposter11.pdf
+## 2024 函館まちかど水族館
+遊休施設を活用した水族館構想とスマートフォンアプリの開発。青森市学生ビジネスアイデアコンテスト グランプリ受賞。
+- OMO型ビジネスモデルの構築
+- 物理空間(水槽) × デジタル(アプリ)の融合
+- 青森市学生ビジネスアイデアコンテスト グランプリ
+- 産学連携を通じた海洋教育の実践
+タグ: OMO, アプリ開発, 地方創生
+記事: 青森市学生ビジネスアイデアコンテストで本学チームがグランプリ受賞（公立はこだて未来大学） https://www.fun.ac.jp/30669/
+## 2025.06 株式会社TackMore 設立
+電子名刺サービス「RemeMore」を主力プロダクトとする法人を設立。CEO就任。
+- 代表取締役CEOとして経営全般を統括
+- RemeMore: NFC/QRコードによるデジタル名刺サービス
+- 学生・フリーランスを主なターゲットとするB2C SaaS
+- 大学生協との提携による店頭販売を実現
+タグ: 起業, SaaS, CEO
+記事: 公立はこだて未来大学発スタートアップ称号授与のお知らせ（株式会社TackMore） https://tackmore.jp/news/20251003-000000
+記事: スタートアップ支援（公立はこだて未来大学） https://www.fun.ac.jp/research/startup-support/
+記事: 会社概要（株式会社TackMore） https://tackmore.jp/about
+## 2025.06 アオタケプロジェクト2025 採択
+東北・北海道エリアの広域スタートアップ・エコシステムに採択。150万円の資金を活用した高速仮説検証を実践。
+- 東北・北海道広域スタートアップ支援プログラムに採択
+- 「失敗を10個重ねること」を目標に掲げる
+- リーンスタートアップ手法に基づく高速仮説検証
+- 数百人のユーザー獲得を目指す実践的アプローチ
+タグ: スタートアップ, 資金調達, アクセラレーター
+記事: アオタケプロジェクト2025 採択者紹介② 祐川雅治さん（スパークル株式会社（note）） https://note.com/spurcle_tohoku/n/nceff2fb09dce
+記事: 「アオタケプロジェクト」採択のお知らせ（株式会社TackMore） https://tackmore.jp/news/20250628-000000
+記事: AOTAKE Project（アオタケプロジェクト） https://aizu-startups-foundation.com/aotake/top
+## 2026.11 JPHACKS 2026 Award Day
+ドライブ・コンパニオン「TABIRECO」で総合2位、審査委員特別賞（登大遊氏）、ロート製薬賞、サイバーエージェント賞を受賞。JPHACKS Innovator 認定。
+- Award Day 総合2位（全国14チーム中）
+- 審査委員特別賞（登大遊氏）
+- ロート製薬賞
+- サイバーエージェント賞
+- JPHACKS Innovator 認定
+タグ: ハッカソン, KMP, Android Auto, UX
+記事: JPHACKS 2026（JPHACKS） https://jphacks.com
+## 2026.11 HSFC認定 アントレプレナーシップ学生アンバサダー（第1期）
+HSFC（北海道未来創造スタートアップ育成相互支援ネットワーク）の部会の審議で、参画9機関から推薦された計27名の第1期として承認。分野は「研究・社会実装」。
+- 参画9機関から推薦された計27名が第1期として承認（2026年11月）
+- 分野：研究・社会実装
+- 公立はこだて未来大学からは1名
+- 挑戦や経験を次の世代へつなぎ、学生同士の交流と挑戦の輪を広げる制度
+タグ: アントレプレナーシップ, 研究・社会実装, HSFC
+記事: アントレプレナーシップ学生アンバサダー（HSFC） https://hsfc.jp/portfolio/ambassador/
+
+# プロジェクト
+## TABIRECO — ドライブ・コンパニオン（2026.10 〜 現在）
+景色の良いルートと道のりに合わせた音楽を提案するドライブ・コンパニオン。GPS・天気・車内の雰囲気からルートと選曲を最適化し、Android Auto の車載画面にも対応。自前の経路サーバー（Valhalla）で景観ルートを計算。JPHACKS 2026 Award Day 総合2位、審査委員特別賞（登大遊氏）、ロート製薬賞、サイバーエージェント賞を受賞。JPHACKS Innovator 認定。
+技術: Kotlin Multiplatform, Android Auto, Valhalla, Spotify API, MapLibre
+リンク: https://github.com/jphacks/sp_2608
+スライド: JPHACKS 2026 Award Day ピッチ（2026年11月15日）
+## RemeMore — 電子名刺サービス（2025.06 〜 現在）
+NFC/QRコードを活用したデジタル名刺サービス。物理カード「Reme Card」と、プロフィールページを一元管理するWebアプリケーションを融合。ペーパーレス化とESG経営を推進する複合型SaaSプロダクト。
+技術: Next.js, SaaS, NFC, QR, TypeScript
+リンク: https://reme-more.com
+スライド: サービス紹介資料（2025年11月）
+スライド: 起業家甲子園の発表資料
+スライド: 発表資料「かざす、繋がる、魅せる。」
+## マグログ — デジタル操業日誌（2024.04 〜 現在）
+松前町のマグロ漁業における漁獲情報共有を、電話（同期型通信）からWebアプリ（非同期型）へ移行。29隻全漁船に100%導入を達成し、現在も漁協向けシステムとして実運用中。高齢漁業者が船上で直感的に操作できるUI/UXを追求。旧来のPHPシステムからNext.js / PostgreSQL構成へリプレイスを行った。
+技術: Next.js, PostgreSQL, Cloudflare, UI/UX, 水産業DX
+リンク: https://www.fun.ac.jp/project/?project-year=2024
+資料: プロジェクト報告書 https://www.fun.ac.jp/wp/wp-content/uploads/2024_project11.pdf
+資料: グループ報告書 https://www.fun.ac.jp/wp/wp-content/uploads/2024_group11.pdf
+資料: ポスター https://www.fun.ac.jp/wp/wp-content/uploads/2024_mainposter11.pdf
+スライド: スマート道南プロジェクトの成果発表（2024年12月6日）
+## 修士研究 — マグロ延縄漁業の操業分析・漁場選択支援（2026 〜 現在）
+公立はこだて未来大学大学院での修士研究（和田研究室）。松前マグロ延縄漁業のGNSS航跡データや海面水温（SST）データを解析し、pandas / scikit-learn / XGBoost等を用いたデータ分析・機械学習による漁場選択支援に取り組む。漁場データの可視化Webアプリ「open-fishmap」も開発。
+技術: Python, 機械学習, データ分析, Streamlit, 水産業
+リンク: https://github.com/masaBa-13/open-fishmap
+スライド: 電子情報通信学会北海道支部大会の発表資料（2026年10月31日）
+## Codary — AI技術ブログ生成サービス（2026）
+GDGoC Japan Hackathon 2026 提出作品。GitHubのコード差分とAIとの対話ログから、技術ブログ記事を自動生成するサービス。フロントエンドはFlutter + Firebase、バックエンドはTypeScript + Express + Docker、記事生成にはVertex AI（Gemini）を活用。
+技術: Flutter, Firebase, Vertex AI, TypeScript, ハッカソン
+スライド: Codaryの発表資料
+## ISARIBI with コーポレートサイト（2026）
+ISARIBI with のコーポレートサイト制作（受託）。Next.js / TypeScriptで構築し、多言語対応（next-intl）とCloudflare上での配信に対応したモダンな構成で開発。
+技術: Next.js, TypeScript, Tailwind CSS, Cloudflare, 受託開発
+リンク: https://isaribi-with.org
+## AIMA — 日程調整サービス（2026）
+Googleカレンダーの空き時間を共有し、日程調整を効率化するサービス「AIMA」。Cloudflare Workers上で動作し、Google Calendar APIとOAuth 2.0による認証連携を実装。
+技術: Cloudflare Workers, TypeScript, Google Calendar API, OAuth
+リンク: https://github.com/masaBa-13/share-calendar
+## code-health-viz — コードヘルス可視化ツール（2026）
+コードの健全性を定量化し、関数コールグラフとして可視化するPython製ツール。tree-sitterによる構文解析とnetworkxによるグラフ分析を用い、テスト・型チェックを備えたOSSスタイルの開発を実践。
+技術: Python, tree-sitter, Flask, OSS
+リンク: https://github.com/masaBa-13/code-health-viz
+## Swift RAW Editor — macOS RAW現像エディタ（2026）
+SwiftUIとMetalで構築したmacOSネイティブのRAW現像エディタ。外部ライブラリに依存しない実装で、GPUによる画像処理を行う。
+技術: Swift, SwiftUI, Metal, macOS
+リンク: https://github.com/masaBa-13/swift-raw-editor
+## IoT箱罠検知システム（2024.04 〜 2025.03）
+電波法のコンプライアンスを維持しつつ、ヒグマ等の大型野生動物捕獲用箱罠の作動をIoTで遠隔検知。加速度センサーから磁気センサーへの反復的最適化により、環境耐性と確実性を実現。
+技術: IoT, ハードウェア, センサー, 鳥獣対策
+リンク: https://www.ehako.com/news/news2024a/14437_index_msg.shtml
+資料: プロジェクト報告書 https://www.fun.ac.jp/wp/wp-content/uploads/2024_project11.pdf
+資料: グループ報告書 https://www.fun.ac.jp/wp/wp-content/uploads/2024_group11.pdf
+資料: ポスター https://www.fun.ac.jp/wp/wp-content/uploads/2024_mainposter11.pdf
+スライド: スマート道南プロジェクトの成果発表（2024年12月6日）
+## 函館まちかど水族館 アプリ（2024）
+遊休施設に設置した水槽（Offline）と、インタラクティブな生態解説アプリ（Online）を融合したOMO型プロジェクト。青森市学生ビジネスアイデアコンテスト グランプリ受賞。
+技術: スマホアプリ, OMO, 地方創生, 教育
+リンク: https://www.fun.ac.jp/30669/
+スライド: 青森市学生ビジネスアイデアコンテストの発表資料
+## 99Bar — 学生のためのBar（2024.02 〜 2025.03）
+学生の「やりたい」を叶える実践的経営体験の場。ターゲット分析・経費管理などビジネスの現場を提供。未利用魚を活用したメニュー開発も並行して実施。
+技術: 経営, コミュニティ, 飲食, 未利用魚
+リンク: https://note.com/isaribi_with/n/n4a6fbe618ee5
+スライド: 99にともしびPJの成果報告（2024年9月29日）
+スライド: VISION OF 99BAR（2024年8月15日）
+## DXCUP2024 — 遊牧民IoTソリューション（2023.06 〜 2023.12）
+遊牧民の社会課題（商店・教育・医療アクセス困難と、環境に左右される牧畜業の不安定性）を解決するIoTソリューションを提案・発表。
+技術: IoT, DX, JICA, ソーシャル
+リンク: https://www.jica.go.jp/information/seminar/2023/20231226_2.html
+スライド: 家畜の体調モニタリングシステムの発表資料
+
+# スキル（自己評価の目安 %）
+## Frontend
+Next.js / React 90% / TypeScript 85% / HTML / CSS 90% / Tailwind CSS 85% / Flutter 55%
+## Backend & Infra
+Node.js 75% / PostgreSQL / Firebase 80% / Cloudflare (Workers / Pages / D1 / R2) 80% / REST API Design 60% / Docker / GitHub Actions 55%
+## Data & AI
+Python 85% / データ分析 (pandas / numpy) 80% / 機械学習 (scikit-learn / XGBoost) 70% / LLM活用 (Claude / Gemini / Vertex AI) 75%
+## Mobile & Desktop
+Swift / SwiftUI (Metal) 60% / Kotlin (Android) 50%
+## IoT & Hardware
+Arduino / Spresense 75% / センサー設計 (磁気/加速度) 70% / ELTRES / LPWA 65% / 電波法コンプライアンス 55%
+## Business & Management
+起業 / 法人経営 85% / プロダクトマネジメント 80% / コミュニティ運営 90% / ピッチ / プレゼンテーション 85%
+
+# 連絡先
+- メール: tackmoreinc@gmail.com
+- Website: https://tackmore.jp
+- GitHub: https://github.com/masaBa-13
+- X / Twitter: https://x.com/masa_tkinc
+- LinkedIn: https://www.linkedin.com/in/%E9%9B%85%E6%B2%BB-%E7%A5%90%E5%B7%9D-3ab18039a/
+- Facebook: https://www.facebook.com/share/1ZKJv4gs5s/?mibextid=wwXIfr
