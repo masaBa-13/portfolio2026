@@ -9,9 +9,8 @@ const PHOTO = timelineData
 
 export default function About() {
     const { t } = useApp();
-    const { specs, summary, summaryHighlight, philosophy, philosophyHand } = t.about;
+    const { specs, summary, summaryHighlight, philosophy } = t.about;
     const [head, tail] = philosophy.split(' × ');
-    const [handBefore, handAfter] = head.split(philosophyHand);
 
     return (
         <section id="about" className="sec">
@@ -20,11 +19,7 @@ export default function About() {
                     <h2 className="sec-h">{t.nav.about}</h2>
                     <div className="sec-body">
                         <p className="about-lead">
-                            <span>
-                                {handBefore}
-                                <span className="hand">{philosophyHand}</span>
-                                {handAfter} ×
-                            </span>{' '}
+                            <span>{head} ×</span>{' '}
                             <span>{tail}</span>
                         </p>
                         <figure className="about-photo">

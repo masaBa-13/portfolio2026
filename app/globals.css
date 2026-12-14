@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Yusei+Magic&text=%E6%B3%A5%E8%87%AD%E3%81%84gritty&display=swap');
 
 /* 白と墨に、面と強調の青を1色だけ足す。帯は濃い灰 */
 :root {
@@ -20,7 +19,6 @@
   --scrim: rgba(0, 0, 0, 0.35);
   --font-body: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif;
   --font-display: 'Anton', 'Impact', sans-serif;
-  --font-hand: 'Yusei Magic', var(--font-body);
   --gutter: 20px;
   --bar-height: 56px;
 }
@@ -113,7 +111,7 @@ strong {
   letter-spacing: 0.08em;
 }
 
-/* 私について: 理念を極太で大きく。「泥臭い」だけ手書きの書体にする */
+/* 私について: 理念を極太で大きく */
 .about-lead {
   margin-bottom: 28px;
   font-size: 26px;
@@ -125,14 +123,6 @@ strong {
 .about-lead > span {
   display: inline-block;
   word-break: keep-all;
-}
-
-.hand {
-  font-family: var(--font-hand);
-  font-size: 1.3em;
-  font-weight: 400;
-  line-height: 1;
-  letter-spacing: 0.06em;
 }
 
 /* 写真は平行四辺形に切り、後ろに青の面をずらして置く */
